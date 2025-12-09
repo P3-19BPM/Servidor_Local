@@ -179,3 +179,24 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+
+# Ignorar ambiente virtual
+venvSERVIDOR/
+venv/
+env/
+
+# Ignorar compilação Python
+__pycache__/
+*.pyc
+
+# Ignorar arquivos de ambiente (segurança)
+.env
+
+# Ignorar banco de dados local (se houver sqlite)
+*.sqlite3
+*.db
+
+# Ignorar arquivos temporários do sistema
+.DS_Store
+Thumbs.db
